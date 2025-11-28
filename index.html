@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №11 - Бранець Юрій ПП-26</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        .task-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .task-list li {
+            margin: 10px 0;
+            padding: 15px;
+            background-color: #f8f9fa;
+            border-left: 4px solid #3498db;
+            border-radius: 4px;
+        }
+        .task-list a {
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: bold;
+            display: block;
+        }
+        .task-list a:hover {
+            color: #3498db;
+        }
+        .student-info {
+            background-color: #e8f4fc;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Лабораторна робота №11: Основи JavaScript</h1>
+    
+    <div class="student-info">
+        <h2>Виконав: Бранець Юрій</h2>
+        <p>Група: ПП-26</p>
+    </div>
+
+    <h2>Список виконаних завдань:</h2>
+    <ul class="task-list">
+        <li><a href="lab1_1.html" target="_blank">Завдання 1: Робота з діалоговими вікнами</a></li>
+        <li><a href="lab1_2.html" target="_blank">Завдання 2: Обчислення арифметичних виразів</a></li>
+        <li><a href="lab1_3.html" target="_blank">Завдання 3: Обчислення площі та периметра фігур</a></li>
+        <li><a href="lab1_4.html" target="_blank">Завдання 4: Формування динамічних сторінок</a></li>
+    </ul>
+
+    <script>
+        document.getElementById('current-date').textContent = new Date().toLocaleDateString('uk-UA');
+    </script>
+</body>
+</html>

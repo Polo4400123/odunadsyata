@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Обчислення арифметичних виразів - Бранець Юрій ПП-26</title>
+	</head>
+	<body>
+		<script> 
+			"use strict";
+			const x = parseInt(prompt("Введіть значення x для обчислення виразу y = (x² + 3x - 5) / (2x - 7)", ""));
+			
+			if (2*x - 7 === 0) {
+				alert("Помилка: ділення на нуль! Значення x не може бути 3.5");
+				document.write("<h1>Помилка обчислення</h1>");
+				document.write("<p>Ділення на нуль при x = " + x + "</p>");
+			} else {
+				const y = (x*x + 3*x - 5) / (2*x - 7);
+				alert("Результат обчислення: y = " + y.toFixed(2));
+				
+				document.write("<h1>Результат обчислення арифметичного виразу</h1>");
+				document.write("<p>Вхідні дані: x = " + x + "</p>");
+				document.write("<p>Вираз: y = (x² + 3x - 5) / (2x - 7)</p>");
+				document.write("<p>Результат: y = " + y.toFixed(4) + "</p>");
+			}
+		</script>
+	</body>
+</html>
